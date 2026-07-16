@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | Nobel Cow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/listings.css">
+</head>
+<body>
+    <div class="page-shell auth-bg-shell">
+        <header class="topbar">
+            <button class="topbar-mobile-toggle" type="button" aria-label="Open navigation menu" aria-controls="mobile-nav-drawer" aria-expanded="false">
+                <span class="material-symbols-rounded" aria-hidden="true">menu</span>
+            </button>
+
+            <a class="brand" href="../../index.html">
+                <img class="brand-logo" src="../imgs/logo.svg" alt="Nobel Cow logo">
+            </a>
+
+            <nav class="nav-links" aria-label="Primary">
+                <a href="./real_estate.html">Properties</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./news.html">News</a>
+                <a href="#">Guides</a>
+                <a href="#">Agents</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a class="btn btn-outline" href="./sign-in.html">Sign In</a>
+                <a class="btn btn-solid" href="./sign-up.html">Sign Up</a>
+            </div>
+        </header>
+
+        <div class="mobile-nav-overlay" hidden></div>
+
+        <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+            <div class="mobile-nav-head">
+                <a class="brand" href="../../index.html">
+                    <img class="brand-logo" src="../imgs/logo.svg" alt="Nobel Cow logo">
+                </a>
+                <button class="mobile-nav-close" type="button" aria-label="Close navigation menu">
+                    <span class="material-symbols-rounded" aria-hidden="true">close</span>
+                </button>
+            </div>
+
+            <nav class="mobile-nav-links" aria-label="Mobile primary">
+                <a href="./real_estate.html">Properties</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./news.html">News</a>
+                <a href="#">Guides</a>
+                <a href="#">Agents</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="mobile-nav-actions">
+                <a class="btn mobile-nav-auth-btn" href="./sign-in.html">
+                    <span class="material-symbols-rounded" aria-hidden="true">login</span>
+                    <span>Sign In</span>
+                </a>
+                <a class="btn mobile-nav-auth-btn mobile-nav-auth-btn-primary" href="./sign-up.html">
+                    <span class="material-symbols-rounded" aria-hidden="true">person_add</span>
+                    <span>Sign Up</span>
+                </a>
+            </div>
+        </aside>
+
+        <main class="auth-main">
+            <section class="auth-layout" aria-labelledby="sign-in-heading">
+                <section class="auth-panel auth-signin-visual">
+                    <div class="auth-head">
+                        <p class="eyebrow">Welcome Back</p>
+                        <h1 class="auth-title" id="sign-in-heading">Return to your saved homes, launch watchlists, and buyer notes.</h1>
+                        <p class="auth-copy">Use your Nobel Cow account to continue comparing properties, following upcoming projects, and keeping your shortlist synced across visits.</p>
+                    </div>
+
+                    <div class="auth-promo-stack">
+                        <article class="auth-promo-card">
+                            <strong>Saved comparisons</strong>
+                            <p>Jump back into the properties and project phases you were already evaluating.</p>
+                        </article>
+                        <article class="auth-promo-card">
+                            <strong>Instant context</strong>
+                            <p>Keep listings, district signals, and launch updates tied together instead of spread across tabs.</p>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="auth-side-panel auth-form-panel">
+                    <div class="auth-head">
+                        <p class="eyebrow">Sign In</p>
+                        <h2 class="auth-title">Continue from where you left off.</h2>
+                        <p class="auth-copy">Enter your account details to reopen saved searches, shortlist notes, and project alerts.</p>
+                    </div>
+
+                    <form class="auth-form">
+                        <div class="auth-field">
+                            <label for="sign-in-email">Email address</label>
+                            <input id="sign-in-email" type="email" placeholder="you@example.com">
+                        </div>
+                        <div class="auth-field">
+                            <label for="sign-in-password">Password</label>
+                            <input id="sign-in-password" type="password" placeholder="Enter your password">
+                        </div>
+                        <div class="auth-inline-row">
+                            <label class="auth-check">
+                                <input type="checkbox">
+                                <span>Keep me signed in</span>
+                            </label>
+                            <a class="auth-link" href="#">Forgot password?</a>
+                        </div>
+                        <button class="btn auth-submit" type="submit">Sign In</button>
+                    </form>
+
+                    <div class="auth-secondary">
+                        <div class="auth-divider">or continue with</div>
+                        <div class="auth-alt-actions">
+                            <a class="auth-alt-btn" href="#">Google</a>
+                            <a class="auth-alt-btn" href="#">Apple</a>
+                        </div>
+                        <p class="auth-footnote">New here? <a class="auth-link" href="./sign-up.html">Create an account</a></p>
+                    </div>
+                </section>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img class="footer-logo" src="../imgs/logo.svg" alt="Nobel Cow logo">
+                    <p>Trusted real estate listings, project updates, and local guidance for buyers, renters, and investors.</p>
+                </div>
+
+                <div>
+                    <h2 class="footer-title">Contact</h2>
+                    <div class="footer-stack">
+                        <p class="footer-label">Hotline</p>
+                        <a href="tel:+84800123456">+84 (800) 123-456</a>
+                        <p class="footer-label">Email</p>
+                        <a href="mailto:hello@nobelcow.vn">hello@nobelcow.vn</a>
+                        <p class="footer-label">Office</p>
+                        <p>District 1, Ho Chi Minh City</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="footer-title">Explore</h2>
+                    <div class="footer-links">
+                        <a href="./real_estate.html">Apartments for Sale</a>
+                        <a href="./projects.html">New Launch Projects</a>
+                        <a href="./news.html">Market News</a>
+                        <a href="./sign-up.html">Create Account</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="footer-title">Support</h2>
+                    <div class="footer-links">
+                        <a href="#">Buying Guide</a>
+                        <a href="#">Selling With Us</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nobel Cow Real Estate. All rights reserved.</p>
+                <p>Built for clear listings, practical insights, and faster property discovery.</p>
+            </div>
+        </footer>
+    </div>
+    <script src='../js/site.js' defer></script>
+</body>
+</html>
+

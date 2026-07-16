@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nobel Cow Real Estate Listings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/listings.css">
+</head>
+<body>
+    <div class="page-shell listing-page-shell">
+        <header class="topbar">
+            <button class="topbar-mobile-toggle" type="button" aria-label="Open navigation menu" aria-controls="mobile-nav-drawer" aria-expanded="false">
+                <span class="material-symbols-rounded" aria-hidden="true">menu</span>
+            </button>
+
+            <a class="brand" href="../../index.html">
+                <img class="brand-logo" src="../imgs/logo.svg" alt="Nobel Cow logo">
+            </a>
+
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#">Properties</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./news.html">News</a>
+                <a href="#">Guides</a>
+                <a href="#">Agents</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a class="btn btn-outline" href="./sign-in.html">Sign In</a>
+                <a class="btn btn-solid" href="./sign-up.html">Sign Up</a>
+            </div>
+        </header>
+
+        <div class="mobile-nav-overlay" hidden></div>
+
+        <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+            <div class="mobile-nav-head">
+                <a class="brand" href="../../index.html">
+                    <img class="brand-logo" src="../imgs/logo.svg" alt="Nobel Cow logo">
+                </a>
+                <button class="mobile-nav-close" type="button" aria-label="Close navigation menu">
+                    <span class="material-symbols-rounded" aria-hidden="true">close</span>
+                </button>
+            </div>
+
+            <nav class="mobile-nav-links" aria-label="Mobile primary">
+                <a href="#">Properties</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./news.html">News</a>
+                <a href="#">Guides</a>
+                <a href="#">Agents</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="mobile-nav-actions">
+                <a class="btn mobile-nav-auth-btn" href="./sign-in.html">
+                    <span class="material-symbols-rounded" aria-hidden="true">login</span>
+                    <span>Sign In</span>
+                </a>
+                <a class="btn mobile-nav-auth-btn mobile-nav-auth-btn-primary" href="./sign-up.html">
+                    <span class="material-symbols-rounded" aria-hidden="true">person_add</span>
+                    <span>Sign Up</span>
+                </a>
+            </div>
+        </aside>
+
+        <main class="listing-main listing-redesign">
+            <h1 id="listing-heading" class="sr-only">Available Properties</h1>
+            <form class="search-wrap listing-search-wrap">
+                <label class="sr-only" for="listing-search">Search properties</label>
+                <input id="listing-search" type="search" placeholder="Search by city, district, view, or budget...">
+                <button class="search-btn" type="submit" aria-label="Search">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M11 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14Z" stroke="currentColor" stroke-width="2"/>
+                        <path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </form>
+
+            <div class="listing-mode-tabs" aria-label="Listing modes">
+                <span class="listing-mode-tab listing-mode-tab-active">For Sale</span>
+                <span class="listing-mode-tab">Verified First</span>
+                <span class="listing-mode-tab">Map-friendly Areas</span>
+            </div>
+
+            <section class="listing-layout" aria-labelledby="listing-heading">
+                <aside class="listing-sidebar">
+                    <div class="listing-panel">
+                        <p class="listing-panel-label">Quick Filters</p>
+                        <div class="listing-filter-stack">
+                            <button class="filter-chip" type="button">Ho Chi Minh City</button>
+                            <button class="filter-chip" type="button">Villa and Townhouse</button>
+                            <button class="filter-chip" type="button">VND 3B to 20B</button>
+                            <button class="filter-chip" type="button">2 to 4 Bedrooms</button>
+                            <button class="filter-chip filter-chip-action" type="button">Apply Filters</button>
+                        </div>
+                    </div>
+
+                    <div class="listing-panel listing-sidebar-note">
+                        <p class="listing-panel-label">Snapshot</p>
+                        <div class="listing-stat-list">
+                            <div>
+                                <strong>08</strong>
+                                <span>Current homes on page</span>
+                            </div>
+                            <div>
+                                <strong>08</strong>
+                                <span>Direct detail pages rebuilt</span>
+                            </div>
+                            <div>
+                                <strong>01</strong>
+                                <span>Cleaner split layout</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <section class="listing-results">
+                    <div class="listing-results-top">
+                        <p class="listing-result-count">Showing 8 residential properties</p>
+                        <div class="listing-results-actions">
+                            <div class="view-toggle" aria-label="Layout view">
+                                <button class="view-btn active" type="button" data-view="row" aria-label="Row view">
+                                    <span class="material-symbols-rounded" aria-hidden="true">view_list</span>
+                                </button>
+                                <button class="view-btn" type="button" data-view="grid" aria-label="Grid view">
+                                    <span class="material-symbols-rounded" aria-hidden="true">grid_view</span>
+                                </button>
+                            </div>
+                            <button class="show-more-btn listing-sort-btn" type="button">Map View</button>
+                            <button class="show-more-btn listing-sort-btn" type="button">Newest First</button>
+                        </div>
+                    </div>
+
+                    <div class="listing-card-stack" id="listing-container">
+                        <article class="listing-row-card">
+                            <a class="listing-row-link" href="./listings/riverside-garden-villa.html">
+                                <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80" alt="Bright modern villa living room">
+                                <div class="listing-row-body">
+                                    <div class="listing-row-head">
+                                        <div>
+                                            <p class="listing-card-tag">Villa</p>
+                                            <h2>Riverside Garden Villa</h2>
+                                            <div class="rating-row" aria-label="Rated 4.9 out of 5 from 38 reviews">
+                                                <span class="rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                                <span class="rating-score">4.9</span>
+                                                <span class="rating-count">(38 reviews)</span>
+                                            </div>
+                                        </div>
+                                        <p class="listing-row-price">VND 18,500,000,000</p>
+                                    </div>
+                                    <div class="listing-row-meta">
+                                        <span>District 2</span>
+                                        <span>4 bedrooms</span>
+                                        <span>420 sqm</span>
+                                    </div>
+                                    <p class="listing-row-copy">Private garden, open-plan living spaces, and fast access to the city center. The layout is oriented toward owner-occupiers who want privacy without leaving the urban core.</p>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="listing-row-card">
+                            <a class="listing-row-link" href="./listings/sunset-park-townhouse.html">
+                                <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80" alt="Contemporary house exterior at sunset">
+                                <div class="listing-row-body">
+                                    <div class="listing-row-head">
+                                        <div>
+                                            <p class="listing-card-tag">Townhouse</p>
+                                            <h2>Sunset Park Townhouse</h2>
+                                            <div class="rating-row" aria-label="Rated 4.7 out of 5 from 24 reviews">
+                                                <span class="rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                                <span class="rating-score">4.7</span>
+                                                <span class="rating-count">(24 reviews)</span>
+                                            </div>
+                                        </div>
+                                        <p class="listing-row-price">VND 9,800,000,000</p>
+                                    </div>
+                                    <div class="listing-row-meta">
+                                        <span>Phu Nhuan</span>
+                                        <span>3 bedrooms</span>
+                                        <span>265 sqm</span>
+                                    </div>
+                                    <p class="listing-row-copy">A compact urban layout with three floors, private parking, and a rooftop terrace. Better for practical comparison than a heavy card stack because all the essentials sit in one line of sight.</p>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="listing-row-card">
+                            <a class="listing-row-link" href="./listings/skyline-crest-residence.html">
+                                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80" alt="Luxury home facade in evening light">
+                                <div class="listing-row-body">
+                                    <div class="listing-row-head">
+                                        <div>
+                                            <p class="listing-card-tag">Residence</p>
+                                            <h2>Skyline Crest Residence</h2>
+                                            <div class="rating-row" aria-label="Rated 4.8 out of 5 from 31 reviews">
+                                                <span class="rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                                <span class="rating-score">4.8</span>
+                                                <span class="rating-count">(31 reviews)</span>
+                                            </div>
+                                        </div>
+                                        <p class="listing-row-price">VND 12,000,000,000</p>
+                                    </div>
+                                    <div class="listing-row-meta">
+                                        <span>Thu Duc City</span>
+                                        <span>4 bedrooms</span>
+                                        <span>338 sqm</span>
+                                    </div>
+                                    <p class="listing-row-copy">Elegant facade, generous glazing, and polished interiors built for entertaining. The card is structured as a split panel, not an image with floating content pasted over it.</p>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="listing-row-card">
+                            <a class="listing-row-link" href="./listings/central-parkview-apartment.html">
+                                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" alt="Minimalist apartment bedroom with natural light">
+                                <div class="listing-row-body">
+                                    <div class="listing-row-head">
+                                        <div>
+                                            <p class="listing-card-tag">Apartment</p>
+                                            <h2>Central Parkview Apartment</h2>
+                                            <div class="rating-row" aria-label="Rated 4.6 out of 5 from 19 reviews">
+                                                <span class="rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                                <span class="rating-score">4.6</span>
+                                                <span class="rating-count">(19 reviews)</span>
+                                            </div>
+                                        </div>
+                                        <p class="listing-row-price">VND 4,000,000,000</p>
+                                    </div>
+                                    <div class="listing-row-meta">
+                                        <span>Binh Thanh</span>
+                                        <span>2 bedrooms</span>
+                                        <span>98 sqm</span>
+                                    </div>
+                                    <p class="listing-row-copy">Thoughtful apartment living with light-filled rooms and practical city access. This listing keeps the summary readable without overlapping translucent layers.</p>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="listing-row-card">
+                            <a class="listing-row-link" href="./listings/grand-avenue-residences.html">
+                                <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80" alt="Residential towers in a modern urban district">
+                                <div class="listing-row-body">
+                                    <div class="listing-row-head">
+                                        <div>
+                                            <p class="listing-card-tag">Mixed-use</p>
+                                            <h2>Grand Avenue Residences</h2>
+                                            <div class="rating-row" aria-label="Rated 4.5 out of 5 from 27 reviews">
+                                                <span class="rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                                <span class="rating-score">4.5</span>
+                                                <span class="rating-count">(27 reviews)</span>
+                                            </div>
+                                        </div>
+                                        <p class="listing-row-price">VND 8,500,000,000</p>
+                                    </div>
+                                    <div class="listing-row-meta">
+                                        <span>District 7</span>
+                                        <span>3 bedrooms</span>
+                                        <span>188 sqm</span>
+                                    </div>
+                                    <p class="listing-row-copy">Integrated amenities, retail at street level, and long-term rental appeal. The horizontal card leaves space for district, size, and positioning without crowding the image.</p>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="listing-row-card">
+                            <a class="listing-row-link" href="./listings/oakwood-family-home.html">
+                                <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80" alt="Warm modern kitchen and dining area">
+                                <div class="listing-row-body">
+                                    <div class="listing-row-head">
+                                        <div>
+                                            <p class="listing-card-tag">Family Home</p>
+                                            <h2>Oakwood Family Home</h2>
+                                            <div class="rating-row" aria-label="Rated 4.8 out of 5 from 22 reviews">
+                                                <span class="rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                                <span class="rating-score">4.8</span>
+                                                <span class="rating-count">(22 reviews)</span>
+                                            </div>
+                                        </div>
+                                        <p class="listing-row-price">VND 6,200,000,000</p>
+                                    </div>
+                                    <div class="listing-row-meta">
+                                        <span>Tan Phu</span>
+                                        <span>3 bedrooms</span>
+                                        <span>176 sqm</span>
+                                    </div>
+                                    <p class="listing-row-copy">Comfortable family layout with a large kitchen, natural materials, and calm interiors. The redesign favors consistent spacing over decorative floating effects.</p>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="listing-row-card">
+                            <a class="listing-row-link" href="./listings/city-view-executive-tower.html">
+                                <img src="https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1200&q=80" alt="High-rise apartment building with glass facade">
+                                <div class="listing-row-body">
+                                    <div class="listing-row-head">
+                                        <div>
+                                            <p class="listing-card-tag">High-rise</p>
+                                            <h2>City View Executive Tower</h2>
+                                            <div class="rating-row" aria-label="Rated 4.7 out of 5 from 29 reviews">
+                                                <span class="rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                                <span class="rating-score">4.7</span>
+                                                <span class="rating-count">(29 reviews)</span>
+                                            </div>
+                                        </div>
+                                        <p class="listing-row-price">VND 10,300,000,000</p>
+                                    </div>
+                                    <div class="listing-row-meta">
+                                        <span>Thu Thiem</span>
+                                        <span>3 bedrooms</span>
+                                        <span>205 sqm</span>
+                                    </div>
+                                    <p class="listing-row-copy">High-floor residences designed for buyers who want convenience and skyline views. The text column now reads like a proper listing sheet rather than a hovering caption.</p>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="listing-row-card">
+                            <a class="listing-row-link" href="./listings/maple-court-starter-home.html">
+                                <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=1200&q=80" alt="Cozy bright living room with sofa and windows">
+                                <div class="listing-row-body">
+                                    <div class="listing-row-head">
+                                        <div>
+                                            <p class="listing-card-tag">Starter Home</p>
+                                            <h2>Maple Court Starter Home</h2>
+                                            <div class="rating-row" aria-label="Rated 4.4 out of 5 from 16 reviews">
+                                                <span class="rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                                <span class="rating-score">4.4</span>
+                                                <span class="rating-count">(16 reviews)</span>
+                                            </div>
+                                        </div>
+                                        <p class="listing-row-price">VND 3,200,000,000</p>
+                                    </div>
+                                    <div class="listing-row-meta">
+                                        <span>Go Vap</span>
+                                        <span>2 bedrooms</span>
+                                        <span>124 sqm</span>
+                                    </div>
+                                    <p class="listing-row-copy">Entry-level pricing, welcoming interiors, and easy access to schools and services. It fits the simpler split-card pattern better than the previous layered treatment.</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                </section>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img class="footer-logo" src="../imgs/logo.svg" alt="Nobel Cow logo">
+                    <p>Trusted real estate listings, project updates, and local guidance for buyers, renters, and investors.</p>
+                </div>
+
+                <div>
+                    <h2 class="footer-title">Contact</h2>
+                    <div class="footer-stack">
+                        <p class="footer-label">Hotline</p>
+                        <a href="tel:+84800123456">+84 (800) 123-456</a>
+                        <p class="footer-label">Email</p>
+                        <a href="mailto:hello@nobelcow.vn">hello@nobelcow.vn</a>
+                        <p class="footer-label">Office</p>
+                        <p>District 1, Ho Chi Minh City</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="footer-title">Explore</h2>
+                    <div class="footer-links">
+                        <a href="#">Apartments for Sale</a>
+                        <a href="./projects.html">New Launch Projects</a>
+                        <a href="./news.html">Market News</a>
+                        <a href="#">Agent Directory</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="footer-title">Support</h2>
+                    <div class="footer-links">
+                        <a href="#">Buying Guide</a>
+                        <a href="#">Selling With Us</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nobel Cow Real Estate. All rights reserved.</p>
+                <p>Built for clear listings, practical insights, and faster property discovery.</p>
+            </div>
+        </footer>
+    </div>
+    <script src='../js/site.js' defer></script>
+</body>
+</html>
+

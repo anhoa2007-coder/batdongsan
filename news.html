@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate News | Nobel Cow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/listings.css">
+</head>
+<body>
+    <div class="page-shell listing-page-shell">
+        <header class="topbar">
+            <button class="topbar-mobile-toggle" type="button" aria-label="Open navigation menu" aria-controls="mobile-nav-drawer" aria-expanded="false">
+                <span class="material-symbols-rounded" aria-hidden="true">menu</span>
+            </button>
+
+            <a class="brand" href="../../index.html">
+                <img class="brand-logo" src="../imgs/logo.svg" alt="Nobel Cow logo">
+            </a>
+
+            <nav class="nav-links" aria-label="Primary">
+                <a href="./real_estate.html">Properties</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./news.html">News</a>
+                <a href="#">Guides</a>
+                <a href="#">Agents</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a class="btn btn-outline" href="./sign-in.html">Sign In</a>
+                <a class="btn btn-solid" href="./sign-up.html">Sign Up</a>
+            </div>
+        </header>
+
+        <div class="mobile-nav-overlay" hidden></div>
+
+        <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+            <div class="mobile-nav-head">
+                <a class="brand" href="../../index.html">
+                    <img class="brand-logo" src="../imgs/logo.svg" alt="Nobel Cow logo">
+                </a>
+                <button class="mobile-nav-close" type="button" aria-label="Close navigation menu">
+                    <span class="material-symbols-rounded" aria-hidden="true">close</span>
+                </button>
+            </div>
+
+            <nav class="mobile-nav-links" aria-label="Mobile primary">
+                <a href="./real_estate.html">Properties</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./news.html">News</a>
+                <a href="#">Guides</a>
+                <a href="#">Agents</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="mobile-nav-actions">
+                <a class="btn mobile-nav-auth-btn" href="./sign-in.html">
+                    <span class="material-symbols-rounded" aria-hidden="true">login</span>
+                    <span>Sign In</span>
+                </a>
+                <a class="btn mobile-nav-auth-btn mobile-nav-auth-btn-primary" href="./sign-up.html">
+                    <span class="material-symbols-rounded" aria-hidden="true">person_add</span>
+                    <span>Sign Up</span>
+                </a>
+            </div>
+        </aside>
+
+        <main class="news-main">
+            <section class="news-hub news-hub-page" aria-label="Featured news">
+                <div class="news-tabs" aria-label="News categories">
+                    <a class="news-tab active" href="#">Featured</a>
+                    <a class="news-tab" href="#">Market</a>
+                    <a class="news-tab" href="#">Projects</a>
+                    <a class="news-tab" href="#">Legal</a>
+                    <a class="news-tab" href="#">Guides</a>
+                </div>
+
+                <div class="news-grid">
+                    <article class="news-feature-card">
+                        <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1400&q=80" alt="Modern residential towers in an urban neighborhood">
+                        <div class="news-feature-body">
+                            <span class="news-kicker">Lead story</span>
+                            <h2>Transit-linked urban hubs are setting the pace for the next wave of homebuyer demand</h2>
+                            <p>Developments near metro lines, retail clusters, and office corridors are seeing stronger buyer confidence as daily convenience becomes a bigger driver than sheer square meter count.</p>
+                            <div class="news-meta-row">
+                                <time datetime="2026-04-05">April 5, 2026</time>
+                                <a class="news-link" href="#latest-news">View all stories</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <aside class="news-ranked" aria-label="Top headlines">
+                        <article class="news-ranked-item">
+                            <span class="news-rank">01</span>
+                            <div>
+                                <h3>New township launches in the east are drawing stronger early-stage absorption</h3>
+                                <time datetime="2026-04-04">2 days ago</time>
+                            </div>
+                        </article>
+                        <article class="news-ranked-item">
+                            <span class="news-rank">02</span>
+                            <div>
+                                <h3>Infrastructure upgrades are lifting interest in satellite districts with lower entry prices</h3>
+                                <time datetime="2026-04-03">3 days ago</time>
+                            </div>
+                        </article>
+                        <article class="news-ranked-item">
+                            <span class="news-rank">03</span>
+                            <div>
+                                <h3>Compact luxury apartments continue to lead searches from young professionals</h3>
+                                <time datetime="2026-04-02">4 days ago</time>
+                            </div>
+                        </article>
+                        <article class="news-ranked-item">
+                            <span class="news-rank">04</span>
+                            <div>
+                                <h3>Investors are favoring phased projects with clearer legal progress and handover timelines</h3>
+                                <time datetime="2026-04-01">5 days ago</time>
+                            </div>
+                        </article>
+                        <article class="news-ranked-item">
+                            <span class="news-rank">05</span>
+                            <div>
+                                <h3>Waterfront mixed-use plans are reshaping second-home demand in nearby resort corridors</h3>
+                                <time datetime="2026-03-31">6 days ago</time>
+                            </div>
+                        </article>
+                    </aside>
+                </div>
+
+                <div class="news-card-grid">
+                    <article class="news-brief-card">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="High-rise apartment buildings in daylight">
+                        <div>
+                            <p class="news-brief-label">Project Watch</p>
+                            <h3>Riverside apartment clusters are seeing more inquiries from first-time buyers this quarter</h3>
+                        </div>
+                    </article>
+                    <article class="news-brief-card">
+                        <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=80" alt="Road infrastructure cutting through a developing urban district">
+                        <div>
+                            <p class="news-brief-label">Infrastructure</p>
+                            <h3>Ring-road and bridge projects are expanding the shortlist for value-focused investors</h3>
+                        </div>
+                    </article>
+                    <article class="news-brief-card">
+                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80" alt="Modern apartment interior with soft daylight">
+                        <div>
+                            <p class="news-brief-label">Buying Guide</p>
+                            <h3>How to compare legal status, handover commitments, and long-term livability before booking</h3>
+                        </div>
+                    </article>
+                    <article class="news-brief-card">
+                        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80" alt="Townhouse row in warm sunset light">
+                        <div>
+                            <p class="news-brief-label">Neighborhoods</p>
+                            <h3>Family buyers are prioritizing school access, street calm, and realistic commute times</h3>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="news-columns" id="latest-news" aria-label="Latest and most read news">
+                <div class="news-feed-card">
+                    <div class="section-top news-page-section-top">
+                        <div>
+                            <p class="eyebrow">Latest</p>
+                            <h2 class="news-section-title">Fresh Market Stories</h2>
+                        </div>
+                        <p class="section-copy">Short, scan-friendly updates for people comparing locations, supply, and investment timing.</p>
+                    </div>
+
+                    <div class="news-story-list">
+                        <article class="news-story-item">
+                            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1000&q=80" alt="Townhouses lining a residential street">
+                            <div>
+                                <p class="news-brief-label">Market Watch</p>
+                                <h3>Townhouse inventory in inner districts is tightening as family demand returns ahead of summer</h3>
+                                <p>Mid-sized family homes with parking and school access are moving faster than similarly priced speculative inventory.</p>
+                            </div>
+                        </article>
+                        <article class="news-story-item">
+                            <img src="https://images.unsplash.com/photo-1502672023488-70e25813eb80?auto=format&fit=crop&w=1000&q=80" alt="High-rise skyline under warm daylight">
+                            <div>
+                                <p class="news-brief-label">Projects</p>
+                                <h3>Developers are reshaping launch schedules to align with stronger transit and infrastructure milestones</h3>
+                                <p>Phased release strategies are being used more often to match infrastructure certainty and preserve pricing power.</p>
+                            </div>
+                        </article>
+                        <article class="news-story-item">
+                            <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1000&q=80" alt="Urban mixed-use towers with plazas below">
+                            <div>
+                                <p class="news-brief-label">Urban Growth</p>
+                                <h3>Mixed-use corridors are outperforming isolated blocks in both search visibility and buyer confidence</h3>
+                                <p>Retail frontage, office access, and walkable daily services are helping some projects stand apart before site visits even begin.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <aside class="news-sidebar-stack">
+                    <section class="news-sidebar-card">
+                        <p class="eyebrow">Most Read</p>
+                        <div class="news-bullet-list">
+                            <a href="#">Metro expansion plans are already shifting buyer interest toward western growth corridors</a>
+                            <a href="#">How payment schedules affect buyer confidence in newly launched apartment towers</a>
+                            <a href="#">What legal transparency now means for second-home buyers comparing coastal projects</a>
+                            <a href="#">Why practical neighborhood research is becoming more important than showroom polish</a>
+                        </div>
+                    </section>
+
+                    <section class="news-sidebar-card">
+                        <p class="eyebrow">Newsletter</p>
+                        <h2 class="news-sidebar-title">Weekly market notes for serious buyers</h2>
+                        <p class="news-sidebar-copy">Get a concise digest of launch activity, district momentum, and practical buying guidance every week.</p>
+                        <a class="show-more-btn news-sidebar-btn" href="mailto:hello@nobelcow.vn">Subscribe</a>
+                    </section>
+                </aside>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img class="footer-logo" src="../imgs/logo.svg" alt="Nobel Cow logo">
+                    <p>Trusted real estate listings, project updates, and local guidance for buyers, renters, and investors.</p>
+                </div>
+
+                <div>
+                    <h2 class="footer-title">Contact</h2>
+                    <div class="footer-stack">
+                        <p class="footer-label">Hotline</p>
+                        <a href="tel:+84800123456">+84 (800) 123-456</a>
+                        <p class="footer-label">Email</p>
+                        <a href="mailto:hello@nobelcow.vn">hello@nobelcow.vn</a>
+                        <p class="footer-label">Office</p>
+                        <p>District 1, Ho Chi Minh City</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="footer-title">Explore</h2>
+                    <div class="footer-links">
+                        <a href="./real_estate.html">Apartments for Sale</a>
+                        <a href="./projects.html">New Launch Projects</a>
+                        <a href="./news.html">Market News</a>
+                        <a href="#">Agent Directory</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="footer-title">Support</h2>
+                    <div class="footer-links">
+                        <a href="#">Buying Guide</a>
+                        <a href="#">Selling With Us</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nobel Cow Real Estate. All rights reserved.</p>
+                <p>Built for clear listings, practical insights, and faster property discovery.</p>
+            </div>
+        </footer>
+    </div>
+    <script src='../js/site.js' defer></script>
+</body>
+</html>
+
